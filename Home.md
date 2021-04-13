@@ -1,0 +1,16 @@
+Welcome to the CarGo wiki!
+
+This application is created as partial requirement for assignment submission on TU Dublin's DT080/B Network Applications and Services Honors Degree.
+The application is created in full using Java with Ant and the NetBeans IDE version 12.0 by Edward Hanlon and Muharram Bensaad.
+
+The general idea of this project is to use the above language and software to create a user friendly application to allow users to rent motor vehicles.
+The GUI will be linked to a Microsoft Access database that will hold tables for each category of vehicle (Car, Van, Bike, Truck)
+Within the database there will be a users table to hold usernames, passwords, email, card number, card expiry, card security code, and current rental.
+There will be a Login Page for current users, a Registration Page for new users, a Management page for Admins, and an account page for users to update their current details.
+
+As of 13/4/2021 there has been three commits to the project and the GUI is taking shape
+![GUI Main Page](https://github.com/EdwardHanlon30/CarGo/blob/master/src/WiKi/CarGoMainPage.jpg)
+
+
+
+
